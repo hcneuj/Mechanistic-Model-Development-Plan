@@ -3,29 +3,17 @@
 ## Overview
 The following system is one of the testbed models we implemented our structured plan on. The model is a 7-metabolite glycolysis system of ODEs with the following form[^glyco_ref1], [^glyco_ref2]:
 
-$$
+```math
 \begin{aligned}
         \dot{S}_{1} &= J_{0} - v_{1}, \\
-
-         
         \dot{S}_{2} &= 2 v_{1} - k_{2}  S_{2}  (N - S_{5}) - k_{6}  S_{2} S_{5}, \\
-
-        
         \dot{S}_{3} &= k_{2} S_{2} (N - S_{5}) - k_{3} S_{3} (A - S_{6}), \\
-          
-        
         \dot{S}_{4} &= k_{3} S_{3} (A - S_{6}) - k_{4} S_{4} S_{5} - \kappa (S_{4} - S_{7}), \\
-
-        
         \dot{S}_{5} &= k_{2} S_{2} (N - S_{5}) - k_{4} S_{4} S_{5} - k_{6} S_{2} S_{5}, \\
-
-    
         \dot{S}_{6} &= -2 v_{1} + 2 k_{3} S_{3} (A - S_{6}) - k_{5} S_{6}, \\
-
-        
         \dot{S}_{7} &= \psi \kappa (S_{4} - S_{7}) - k S_{7},
 \end{aligned}
-$$
+```
 Data was generated according to the above model using the following parameters:
 
 $$
