@@ -1,6 +1,8 @@
 # Developing Mechanistic Models Using Agentic AI
----
+
 Our structured plan is a formalized protocol to guide agentic AI in developing systems of ordinary differential equations for any dataset. The use of this plan relies on the agent, as well as the user's knowledge and expertise.
+
+NOTE: These instructions and testbed implementations are all run using Windows OS.
 
 ## Repository Structure
 
@@ -15,7 +17,7 @@ Mechanistic-Model-Development-Plan/
 │   └── RUN_PLAN_TEMPLATE.md
 │
 └── Testbed Models/
-    ├── Independent-Environment-Instructions.txt
+    ├── README.md
     │
     ├── Glycolysis/
     │   ├── README.md

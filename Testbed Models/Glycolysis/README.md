@@ -1,5 +1,5 @@
 # Glycolysis Testbed Model
----
+
 ## Overview
 The following system is one of the testbed models we implemented our structured plan on. The model is a 7-metabolite glycolysis system of ODEs with the following form[^glyco_ref1], [^glyco_ref2]:
 
