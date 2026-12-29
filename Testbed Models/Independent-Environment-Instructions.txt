@@ -1,4 +1,7 @@
-The following steps set up an independent environment for Claude Code to run in so as to ensure the agent does not escape the active, working directory. If deciding to implement the plan without setting up an independent environment, just remove the isolated-claude-settings.json file.
+The following steps set up an independent environment for Claude Code to run in so as
+to ensure the agent does not escape the active, working directory. If deciding to
+implement the plan without setting up an independent environment, just remove the
+isolated-claude-settings.json file.
 
 > Open Windows PowerShell
  
@@ -11,4 +14,6 @@ The following steps set up an independent environment for Claude Code to run in 
  
 > Start Claude Code up with .json environment settings in the folder: claude --settings ".\isolated-claude-settings.json"
  
-Note: After implementing, Claude should act like it has never been activated before (the link to log back in should show up and then, after logging in, Claude will ask what theme you want and if you trust the directory you are in)
+Note: After implementing, Claude should act like it has never been activated before
+(the link to log back in should show up and then, after logging in, Claude will ask
+what theme you want and if you trust the directory you are in)
