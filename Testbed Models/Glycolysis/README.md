@@ -37,7 +37,7 @@ k_{3} = 16.0 & k = 1.8 \\
 $$
 
 ## Claude Code Prompt
-Prompt: Implement @Mechanistic_Model_Development_Plan.md on @S1data.csv, @S2data.csv, @S3data.csv, @S4data.csv, @S5data.csv, @S6data.csv, and @S7data.csv. Known: Glycolysis reaction of seven metabolites. Kinetics MUST be reproduced.
+Implement @Mechanistic_Model_Development_Plan.md on @S1data.csv, @S2data.csv, @S3data.csv, @S4data.csv, @S5data.csv, @S6data.csv, and @S7data.csv. Known: Glycolysis reaction of seven metabolites. Kinetics MUST be reproduced.
 
 ## Instructions
 Upon activating Claude Code on your desktop in the directory containing the plan and data files, enter the above prompt.
