@@ -24,8 +24,8 @@ a_1 = 0.18 & a_5 = 0.02 & a_9 = 0.02 \\
 \end{array}
 $$
 
-
----
 ## Claude Code Prompt
 Prompt: Prompt: Implement @Mechanistic_Model_Development_Plan.md on @PredPrey_data.csv. Known: Predator-Prey dynamics between three species. All three species are predators. Kinetics MUST be reproduced.
 
+## Instructions
+Upon activating Claude Code on your desktop in the directory containing the plan and data files, enter the above prompt.

@@ -39,9 +39,10 @@ $$
 ## Claude Code Prompt
 Prompt: Implement @Mechanistic_Model_Development_Plan.md on @S1data.csv, @S2data.csv, @S3data.csv, @S4data.csv, @S5data.csv, @S6data.csv, and @S7data.csv. Known: Glycolysis reaction of seven metabolites. Kinetics MUST be reproduced.
 
-## References
-[^glyco_ref1]: Wolf, J. & Heinrich, R. Effect of cellular interaction on glycolytic oscillations in yeast: a theoretical investigation. *Biochem.
-J.* **345**, 321–334 (2000). [DOI: 10.1042/bj3450321].
+## Instructions
+Upon activating Claude Code on your desktop in the directory containing the plan and data files, enter the above prompt.
 
-[^glyco_ref2]: Ruoff, S., Christensen, M. K., Wolf, J. & Heinrich, R. Temperature dependency and temperature compensation in a model
-of yeast glycolytic oscillations. *Biophys. Chem.* **106**, 179–192 (2003). [DOI: 10.1016/S0301-4622(03)00191-1].
+## References
+[^glyco_ref1]: Wolf, J. & Heinrich, R. Effect of cellular interaction on glycolytic oscillations in yeast: a theoretical investigation. *Biochem. J.* **345**, 321–334 (2000). [DOI: 10.1042/bj3450321](http://dx.doi.org/10.1042/bj3450321).
+
+[^glyco_ref2]: Ruoff, S., Christensen, M. K., Wolf, J. & Heinrich, R. Temperature dependency and temperature compensation in a model of yeast glycolytic oscillations. *Biophys. Chem.* **106**, 179–192 (2003). [DOI: 10.1016/S0301-4622(03)00191-1](https://doi.org/10.1042/bj3450321).
