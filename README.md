@@ -43,8 +43,6 @@ Mechanistic-Model-Development-Plan/
 ```
 ## Usage
 
-## Usage
-
 Beyond user data file(s), the three files required to implement
 the plan are `Mechanistic_Model_Development_Plan.md`,
 `RUN_PLAN_TEMPLATE.md`, and `odeBLP_MAIN.py`.
@@ -130,3 +128,9 @@ Algorithm 1 presents the general implementation.
     </td>
   </tr>
 </table>
+
+## Case Studies
+Two case study implementations of this plan are included in this repository. The two testbed models are:
+
+- [3-species cyclic Lotka–Volterra model](./Testbed%20Models/PredPrey/)
+- [7-metabolite glycolysis model](./Testbed%20Models/Glycolysis/)
